@@ -6,7 +6,7 @@
 
 1. [엔코더 모터의 원리](https://github.com/suakii/oddMotorStudy/wiki/%EC%97%94%EC%BD%94%EB%8D%94-%EB%AA%A8%ED%84%B0%EC%9D%98-%EC%9B%90%EB%A6%AC)
 
-1. 펄스 카운팅의 개념
+1. [펄스 카운팅의 개념](https://github.com/suakii/oddMotorStudy/wiki/%ED%8E%84%EC%8A%A4-%EC%B9%B4%EC%9A%B4%ED%8C%85%EC%9D%98-%EA%B0%9C%EB%85%90)
 
 1. 모터를 손으로 돌려서 엔코더 값 확인해보기 - 저스트 문자열 출력으로 프로세싱
 
