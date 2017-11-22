@@ -1,1 +1,17 @@
-Welcome to the oddMotorStudy wiki!
+1. Welcome to the oddMotorStudy wiki!
+
+1. 모터의 원리
+
+1. 엔코더 모터의 원리
+
+1. 모터를 손으로 돌려서 엔코더 값 확인해보기 - 저스트 문자열 출력으로 프로세싱
+
+1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
+
+1. 스피트 데스팅 - 그래프 활용
+
+1. pwm 테스팅 - 그래프 활용
+
+1. 모터 두개 테스팅
+
+1. dead reckoning
