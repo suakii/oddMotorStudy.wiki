@@ -1,5 +1,7 @@
 **Welcome to the oddMotorStudy wiki!**
 
+1. [필요부품](https://github.com/suakii/oddMotorStudy/wiki/%ED%95%84%EC%9A%94-%EB%B6%80%ED%92%88)
+
 1. 모터의 원리
 
 1. 엔코더 모터의 원리
