@@ -8,6 +8,8 @@
 
 1. [펄스 카운팅의 개념](https://github.com/suakii/oddMotorStudy/wiki/%ED%8E%84%EC%8A%A4-%EC%B9%B4%EC%9A%B4%ED%8C%85%EC%9D%98-%EA%B0%9C%EB%85%90)
 
+1. 하드웨어 연결하기
+
 1. 펄스 카운팅 - 아두이노 인터럽트 이용
 
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
