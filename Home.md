@@ -4,7 +4,7 @@
 
 1. [모터의 원리](https://github.com/suakii/oddMotorStudy/wiki/%EB%AA%A8%ED%84%B0%EC%9D%98-%EC%9B%90%EB%A6%AC)
 
-1. 엔코더 모터의 원리
+1. [엔코더 모터의 원리](https://github.com/suakii/oddMotorStudy/wiki/%EC%97%94%EC%BD%94%EB%8D%94-%EB%AA%A8%ED%84%B0%EC%9D%98-%EC%9B%90%EB%A6%AC)
 
 1. 모터를 손으로 돌려서 엔코더 값 확인해보기 - 저스트 문자열 출력으로 프로세싱
 
