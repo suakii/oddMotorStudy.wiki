@@ -2,7 +2,7 @@
 
 1. [필요부품](https://github.com/suakii/oddMotorStudy/wiki/%ED%95%84%EC%9A%94-%EB%B6%80%ED%92%88)
 
-1. 모터의 원리
+1. [모터의 원리](https://github.com/suakii/oddMotorStudy/wiki/%EB%AA%A8%ED%84%B0%EC%9D%98-%EC%9B%90%EB%A6%AC)
 
 1. 엔코더 모터의 원리
 
