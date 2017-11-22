@@ -1,4 +1,4 @@
-1. Welcome to the oddMotorStudy wiki!
+**Welcome to the oddMotorStudy wiki!**
 
 1. 모터의 원리
 
