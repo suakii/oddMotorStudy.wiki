@@ -12,6 +12,8 @@
 
 1. [펄스 카운팅:아두이노 인터럽트 이용](https://github.com/suakii/oddMotorStudy/wiki/%ED%8E%84%EC%8A%A4-%EC%B9%B4%EC%9A%B4%ED%8C%85---%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8-%EC%9D%B4%EC%9A%A9)
 
+1. 엔코더 클래스 작성하기
+
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
 
 1. 스피트 데스팅 - 그래프 활용
