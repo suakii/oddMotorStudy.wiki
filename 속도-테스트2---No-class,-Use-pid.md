@@ -167,3 +167,8 @@ void A_CHANGE() {
 ```
 
 [[/image/speedTestPID.jpg|ALT TEXT]]
+
+해당 코드는
+https://github.com/suakii/oddMotorStudy/tree/master/Chapter4_SpeedTestPID/SpeedTestPID_ino
+
+에서 확인할 수 있습니다.
