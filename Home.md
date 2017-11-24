@@ -14,6 +14,8 @@
 
 1. [엔코더 및 모터 클래스 작성하기](https://github.com/suakii/oddMotorStudy/wiki/%EC%97%94%EC%BD%94%EB%8D%94-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
+1. 속도 테스트 - No class, No pid
+
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
 
 1. 스피트 데스팅 - 그래프 활용
