@@ -168,6 +168,25 @@ void A_CHANGE() {
 
 [[/image/speedTestPID.jpg|ALT TEXT]]
 
+여기서 주목해야할 부분은 코드에서 셋팅된 목표치의 최대값 25가 의미하는 수치입니다.
+
+여기서의 수치는 앞서 언급한되로 25회전/10ms 입니다.
+
+25펄스/10ms = 2500펄스/s 가 되며
+
+모터의 스펙상 2100펄스가 1회전이므로
+
+1.785회전/s
+
+가 되고 분당 RPM은
+
+107.14/m
+
+이 되어 모터의 Micro Metal Geared motor w/Encoder - 6V 105RPM 150:1 
+
+스펙의 한꼐치를 넘어가게 되므로 끝까지 올라가지 못하는 것을 볼 수 있습니다.
+
+
 해당 코드는
 https://github.com/suakii/oddMotorStudy/tree/master/Chapter4_SpeedTestPID/SpeedTestPID_ino
 
