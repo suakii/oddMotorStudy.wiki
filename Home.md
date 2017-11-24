@@ -16,6 +16,9 @@
 
 1. [속도 테스트 - No class, No pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
+1. [속도 테스트 - No class, With pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B82---No-class,-Use-pid)
+
+
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
 
 1. 스피트 데스팅 - 그래프 활용
