@@ -18,6 +18,9 @@
 
 1. [속도 테스트2 - No class, With pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B82---No-class,-Use-pid)
 
+1. [속도 테스트3 -with Class, With pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84%ED%85%8C%EC%8A%A4%ED%8A%B83---with-Class,-with-PID)
+
+
 
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
 
