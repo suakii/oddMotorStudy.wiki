@@ -115,3 +115,6 @@ void readLHEncoder()
   lhEncoder.updateCount();
 }
 ```
+자세한 코드는 다음과 같습니다.
+
+https://github.com/suakii/oddMotorStudy/tree/master/Chapter4_SpeedTestClass/SpeedTestClass
