@@ -14,7 +14,7 @@
 
 1. [엔코더 및 모터 클래스 작성하기](https://github.com/suakii/oddMotorStudy/wiki/%EC%97%94%EC%BD%94%EB%8D%94-%EB%B0%8F-%EB%AA%A8%ED%84%B0-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
-1. [속도 테스트 - No class, No pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-No-class,-No-PID)
+1. [속도 테스트1 - No class, No pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-No-class,-No-PID)
 
 1. [속도 테스트2 - No class, With pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B82---No-class,-Use-pid)
 
