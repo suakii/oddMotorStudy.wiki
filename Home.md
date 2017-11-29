@@ -26,6 +26,10 @@
 1. [속도 및 방향 테스팅: With Processing](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%EB%B0%8F-%EB%B0%A9%ED%96%A5-%ED%85%8C%EC%8A%A4%ED%8C%85:-With-Processing)
 
 
+1. [회전 시각화](https://github.com/suakii/oddMotorStudy/wiki/%ED%9A%8C%EC%A0%84-%EC%8B%9C%EA%B0%81%ED%99%94-Simple-Processing)
+
+
+
 
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
 
