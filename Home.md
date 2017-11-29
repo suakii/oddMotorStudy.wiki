@@ -23,6 +23,8 @@
 
 1. [속도 테스트4 -with Class, With pid](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84%ED%85%8C%EC%8A%A4%ED%8A%B84---with-Class,-with-PID)
 
+1. [속도 및 방향 테스팅: With Processing](https://github.com/suakii/oddMotorStudy/wiki/%EC%86%8D%EB%8F%84-%EB%B0%8F-%EB%B0%A9%ED%96%A5-%ED%85%8C%EC%8A%A4%ED%8C%85:-With-Processing)
+
 
 
 1. 한바퀴 돌려 보기 시각화 -놉 버튼 시각화
