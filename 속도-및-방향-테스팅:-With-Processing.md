@@ -6,4 +6,4 @@
 
 자세한 코드는 다음과 같습니다.
 
-https://github.com/suakii/oddMotorStudy/tree/master/Chapter7_SppedTestwithProcessing
+https://github.com/suakii/oddMotorStudy/tree/master/Chapter7_SpeedTestwithProcessing
